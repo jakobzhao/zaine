@@ -1,10 +1,10 @@
 # 赵教授 · Professor Zhao
 
-一位愿意聊地理、情感和 AI 的桌面伙伴。点一下衣领，听他问问，工作效率翻了一倍，省下来的那半天归谁？
+一位愿意聊地理、情感和 AI 的桌面伙伴。“今天辛苦了。这句话要是没人跟你说，我来说。”
 
-**[下载 Mac 版](https://github.com/jakobzhao/professor-zhao/releases/download/v1.4.0/Professor-Zhao-1.4.0-Mac.zip)**　·　**[下载 Windows x64 体验版](https://github.com/jakobzhao/professor-zhao/releases/download/v1.4.0/Professor-Zhao-1.4.0-Windows-x64.exe)**　·　[最新发布和校验值](https://github.com/jakobzhao/professor-zhao/releases/latest)
+**[下载 Mac 版](https://github.com/jakobzhao/professor-zhao/releases/download/v1.4.1/Professor-Zhao-1.4.1-Mac.zip)**　·　**[下载 Windows x64 体验版](https://github.com/jakobzhao/professor-zhao/releases/download/v1.4.1/Professor-Zhao-1.4.1-Windows-x64.exe)**　·　[最新发布和校验值](https://github.com/jakobzhao/professor-zhao/releases/latest)
 
-## 安装 1.4.0
+## 安装 1.4.1
 
 - **macOS 13 及以上**　支持 Apple 芯片和 Intel。解压 ZIP，把「赵教授.app」移到「应用程序」后打开。手动替换前请先退出旧版。应用采用本地签名，未经 Apple 公证，系统可能提示无法验证开发者。
 - **Windows x64**　下载 EXE，双击运行，无需安装。此体验版已通过交叉编译、文件结构检查与对白和提醒逻辑测试，尚未在 Windows 真机上验证。程序未做 Authenticode 签名，系统可能提示未知发布者。通过「设置 → 下载最新版本」手动更新。
@@ -19,7 +19,9 @@
 
 ## 文字独立更新
 
-升级到 1.4.0 后，Mac 和 Windows 会在启动时和每隔 24 小时检查[文字库](data/README.md)，仅下载有变化的文件。右键打开「设置 → 同步内容」也可以立即检查。新文字自动生效，网络中断或文件校验失败时沿用本地内容。首次同步包括 72 条分类对白、18 条悬停短句、22 条提醒和 6 篇论文资料。
+从 1.4.0 起，Mac 和 Windows 会在启动时和每隔 24 小时检查[文字库](data/README.md)，仅下载有变化的文件。右键打开「设置 → 同步内容」也可以立即检查。新文字自动生效，网络中断或文件校验失败时沿用本地内容。第 2 版文字库有 54 条分类对白、18 条分类悬停短句、22 条基础提醒和 6 篇论文资料。
+
+升级到 1.4.1 可使用新版的 20 条互动回应和分时段轮换问候。试试轻点发顶，再在 8 秒内点一次。想歇会儿时，右键选择「陪我歇一会儿」。这些互动和原话署名随安装包发布。
 
 ## Mac 软件更新
 
