@@ -1,34 +1,26 @@
-# 赵教授 · Professor Zhao
+# 在呢 · Zaine
 
-一位愿意聊地理、情感和 AI 的桌面伙伴。“今天辛苦了。这句话要是没人跟你说，我来说。”
+今天想和谁聊聊？把赵教授或段义孚先生请到桌面上，工作间隙聊几句，也可以就这么安静地待着。
 
-**[下载 Mac 版](https://github.com/jakobzhao/professor-zhao/releases/download/v1.4.1/Professor-Zhao-1.4.1-Mac.zip)**　·　**[下载 Windows x64 体验版](https://github.com/jakobzhao/professor-zhao/releases/download/v1.4.1/Professor-Zhao-1.4.1-Windows-x64.exe)**　·　[最新发布和校验值](https://github.com/jakobzhao/professor-zhao/releases/latest)
+**[下载在呢 2.0.0 · Mac](https://github.com/jakobzhao/zaine/releases/download/v2.0.0/Zaine-2.0.0-Mac.zip)**　·　[发布说明和校验值](https://github.com/jakobzhao/zaine/releases/tag/v2.0.0)　·　[Windows x64 · 赵教授单人物版 1.4.1](https://github.com/jakobzhao/zaine/releases/download/v1.4.1/Professor-Zhao-1.4.1-Windows-x64.exe)
 
-## 安装 1.4.1
+## 第一次见面
 
-- **macOS 13 及以上**　支持 Apple 芯片和 Intel。解压 ZIP，把「赵教授.app」移到「应用程序」后打开。手动替换前请先退出旧版。应用采用本地签名，未经 Apple 公证，系统可能提示无法验证开发者。
-- **Windows x64**　下载 EXE，双击运行，无需安装。此体验版已通过交叉编译、文件结构检查与对白和提醒逻辑测试，尚未在 Windows 真机上验证。程序未做 Authenticode 签名，系统可能提示未知发布者。通过「设置 → 下载最新版本」手动更新。
+Mac 版适用于 macOS 13 及以上，支持 Apple 芯片和 Intel。退出旧版，解压 ZIP，将「在呢.app」拖进「应用程序」后打开。采用本地签名，未经 Apple 公证，系统可能提示无法验证开发者。从「赵教授」或「在呢」本机预览版首次迁移需要手动安装。
 
-## 互动
+点头像选择陪伴你的人。右键「切换人物」随时换人，重启后记住上次选择。可以导入本地人物包、人物文件夹或公开 HTTPS 链接。导入前请核对来源。
 
-- 点击衣领、发顶或眼镜，按住拖动换位置。悬停片刻，偶尔会听到一句调侃。右键可暂停主动提醒、切换神态或退出。用机时间在本机按空闲时长估算。
-- 右键直接选日常、工作、旅行、学术、人生或情感。「查找对白」可以搜索新旧内容。AI 创作的对白在气泡下方注明。引用讲稿、笔记或论文时，请核对原文。
-- 遇到相关话题可选「接着说说」。Mac 版可从出处查看精选论文的中文概述，查新使用 Crossref 的 ORCID 记录。Windows 版可打开对应文章。部分全文可能需要机构权限。
+- **赵教授**　日常、工作、旅行、学术、人生和情感。可在漫画与真人形象间切换，查看论文摘要和原文链接。[华盛顿大学 Humanistic GIS Lab 论文集](https://hgis.csde.washington.edu/publications/)
+- **段义孚**　七种手绘神态，20 句原文中译和 4 句生活提醒。点击「出处」查看英文、书目和来源，间接引文注明转引。提醒注明「AI 嘴替 · 非段义孚原话」。人物插画为 AI 辅助创作。
 
-[华盛顿大学 Humanistic GIS Lab 论文集](https://hgis.csde.washington.edu/publications/)
+轻点发顶或眼镜、悬停、拖动都能互动。右键可以选择话题和查找对白。「设置」里可以选形象、换神态、关闭悬停或暂停提醒。用机时长在本机按空闲时间估算。
 
-## 文字独立更新
+## 更新与旧版
 
-从 1.4.0 起，Mac 和 Windows 会在启动时和每隔 24 小时检查[文字库](data/README.md)，仅下载有变化的文件。右键打开「设置 → 同步内容」也可以立即检查。新文字自动生效，网络中断或文件校验失败时沿用本地内容。第 2 版文字库有 54 条分类对白、18 条分类悬停短句、22 条基础提醒和 6 篇论文资料。
+在呢默认每天检查[签名更新清单](https://github.com/jakobzhao/zaine/releases/latest/download/zaine-mac.json)，可在「设置 → 软件更新」里更改更新源或开启自动安装。安装前核验 Ed25519 清单签名、应用标识、版本、安装包大小、SHA-256 与本地代码签名。
 
-升级到 1.4.1 可使用新版的 20 条互动回应和分时段轮换问候。试试轻点发顶，再在 8 秒内点一次。想歇会儿时，右键选择「陪我歇一会儿」。这些互动和原话署名随安装包发布。
+赵教授的[文字库](data/README.md)可独立同步。段义孚的对白、出处与画像随 2.0.0 安装包提供。
 
-## Mac 软件更新
+[赵教授 1.4.1 历史版本](https://github.com/jakobzhao/zaine/releases/tag/v1.4.1)保留独立下载和原有更新清单。Windows x64 体验版仅含赵教授，未做 Authenticode 签名，尚未在 Windows 真机验证。Windows 用户请手动下载 EXE。
 
-默认每天检查一次最新稳定版。发现更新时先提示，可自选自动安装并重启。软件更新不以普通代码提交为准。
-
-默认读取 [GitHub Releases 的签名清单](https://github.com/jakobzhao/professor-zhao/releases/latest/download/zhao-mac.json)。右键选择“设置 → 软件更新 → 更新源”，可填写公开仓库名、仓库网址或静态 HTTPS 清单地址。静态服务器应把相同的签名清单和带版本号的 ZIP 放在同一目录。新来源仍使用内置公钥验签。
-
-自动更新先验证 Ed25519 清单签名、产品标识、版本、大小与 SHA-256，再核对应用签名和公钥。正常替换后，上一版可在软件更新菜单中找到。更新检查只读取发布文件，不上传对话或活动记录。
-
-本仓库用于分发安装包、文字库与更新清单。签名私钥、完整旅行讲稿和论文 PDF 不随仓库发布。
+本仓库用于分发安装包、文字库和更新清单。签名私钥、完整旅行讲稿和论文 PDF 不随仓库发布。
