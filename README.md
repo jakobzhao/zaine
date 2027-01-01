@@ -4,9 +4,17 @@
 
 **[下载在呢 2.4.0 · Mac](https://github.com/jakobzhao/zaine/releases/download/v2.4.0/Zaine-2.4.0-Mac.zip)**　·　**[Windows x64 体验版 2.4.0](https://github.com/jakobzhao/zaine/releases/download/v2.4.0/Zaine-2.4.0-Windows-x64.exe)**　·　[发布说明和校验值](https://github.com/jakobzhao/zaine/releases/tag/v2.4.0)
 
+> **Mac 首次打开时看到「Apple 无法验证『在呢』是否含有恶意软件」？**
+>
+> 2.4.0 使用本地签名，未经 Apple 公证。请先点 **完成（Done）**。仅在确认下载自[本项目发布页](https://github.com/jakobzhao/zaine/releases/tag/v2.4.0)、ZIP 的 SHA-256 与发布页一致且信任此应用时，才继续操作。
+>
+> 打开 **系统设置 → 隐私与安全性**，向下找到「在呢」，点击 **仍要打开（Open Anyway）**，再按提示确认。此操作只对「在呢」生效。
+>
+> 如果提示「将损坏你的电脑」「已损坏」或检测到恶意软件，请停止安装。[查看 Apple 安全说明](https://support.apple.com/zh-cn/102445)
+
 ## 第一次见面
 
-Mac 版适用于 macOS 13 及以上，支持 Apple 芯片和 Intel。退出旧版，解压 ZIP，将「在呢.app」拖进「应用程序」后打开。采用本地签名，未经 Apple 公证，系统可能提示无法验证开发者。从「赵教授」或「在呢」本机预览版首次迁移需要手动安装。
+Mac 版适用于 macOS 13 及以上，支持 Apple 芯片和 Intel。退出旧版，解压 ZIP，将「在呢.app」拖进「应用程序」后打开。从「赵教授」或「在呢」本机预览版首次迁移需要手动安装。
 
 Mac 版点头像选择陪伴你的人。右键「切换人物」随时换人，重启后记住上次选择。可以导入本地人物包、人物文件夹或公开 HTTPS 链接。导入前请核对来源。
 
