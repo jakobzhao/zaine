@@ -2,15 +2,19 @@
 
 今天想和谁聊聊？从十位人物中选一位请到桌面上，工作间隙聊几句，也可以就这么安静地待着。
 
-**[下载在呢 2.4.0 · Mac](https://github.com/jakobzhao/zaine/releases/download/v2.4.0/Zaine-2.4.0-Mac.zip)**　·　**[Windows x64 体验版 2.4.0](https://github.com/jakobzhao/zaine/releases/download/v2.4.0/Zaine-2.4.0-Windows-x64.exe)**　·　[发布说明和校验值](https://github.com/jakobzhao/zaine/releases/tag/v2.4.0)
+**[下载在呢 2.5.0 · Mac](https://github.com/jakobzhao/zaine/releases/download/v2.5.0/Zaine-2.5.0-Mac.zip)**　·　**[Windows x64 体验版 2.5.0](https://github.com/jakobzhao/zaine/releases/download/v2.5.0/Zaine-2.5.0-Windows-x64.exe)**　·　[发布说明和校验值](https://github.com/jakobzhao/zaine/releases/tag/v2.5.0)
 
 > **Mac 首次打开时看到「Apple 无法验证『在呢』是否含有恶意软件」？**
 >
-> 2.4.0 使用本地签名，未经 Apple 公证。请先点 **完成（Done）**。仅在确认下载自[本项目发布页](https://github.com/jakobzhao/zaine/releases/tag/v2.4.0)、ZIP 的 SHA-256 与发布页一致且信任此应用时，才继续操作。
+> 2.5.0 使用本地签名，未经 Apple 公证。请先点 **完成（Done）**。仅在确认下载自[本项目发布页](https://github.com/jakobzhao/zaine/releases/tag/v2.5.0)、ZIP 的 SHA-256 与发布页一致且信任此应用时，才继续操作。
 >
 > 打开 **系统设置 → 隐私与安全性**，向下找到「在呢」，点击 **仍要打开（Open Anyway）**，再按提示确认。此操作只对「在呢」生效。
 >
 > 如果提示「将损坏你的电脑」「已损坏」或检测到恶意软件，请停止安装。[查看 Apple 安全说明](https://support.apple.com/zh-cn/102445)
+
+**2.5.0 新增 54 张人物插画**。庄子指尖停蝶，苏东坡提笔，哈维展开城市地图。右键选择「设置 → 换个神态」即可查看。
+
+Mac 版常驻赵教授，首次启动时从 GitHub 自动下载另外九位的[人物包](https://github.com/jakobzhao/zaine/tree/main/characters)，成功后可离线使用。若只看到赵教授，请联网后右键选择「切换人物 → 同步人物包」。手动导入的同名人物包优先。
 
 ## 第一次见面
 
@@ -23,10 +27,10 @@ Mac 版点头像选择陪伴你的人。右键「切换人物」随时换人，�
 ## 十位桌面伙伴
 
 - **赵教授**　日常、工作、旅行、学术、人生和情感。Mac 版可在漫画与真人形象间切换，查看论文摘要和原文链接。[华盛顿大学 Humanistic GIS Lab 论文集](https://hgis.csde.washington.edu/publications/)
-- **段义孚**　20 句原文中译和 4 句生活提醒。点击「出处」查看英文、书目和来源，间接引文注明转引。提醒注明「AI 嘴替 · 非段义孚原话」。人物插画为 AI 辅助创作。
+- **段义孚**　20 句原文中译和生活提醒。点击「出处」查看英文、书目和来源，间接引文注明转引。提醒注明「AI 嘴替 · 非段义孚原话」。人物插画为 AI 辅助创作。
 
 - **福柯**　从日常生活聊到权力、自我和友谊。
-- **波伏娃、苏东坡、尼采、鲁迅、庄子、马克思、大卫·哈维**　七位新人物共 18 张静态插画、42 条有出处的选句。鼓励、玩笑与提醒单独标注 AI 嘴替。导读和例子供阅读参考。
+- **波伏娃、苏东坡、尼采、鲁迅、庄子、马克思、大卫·哈维**　七位人物共 63 张插画。鼓励、玩笑与提醒单独标注 AI 嘴替。导读和例子供阅读参考。
 
 右键选择「陪我聊聊」「鼓励我一下」「你怎么看？」「逗我开心」或「陪我安静一会儿」。在「听听别人怎么说」里，可以围绕同一个问题换人读几句。
 
@@ -36,7 +40,7 @@ Mac 版点头像选择陪伴你的人。右键「切换人物」随时换人，�
 
 在呢 Mac 版默认每天检查[签名更新清单](https://github.com/jakobzhao/zaine/releases/latest/download/zaine-mac.json)，可在「设置 → 软件更新」里更改更新源或开启自动安装。安装前核验 Ed25519 清单签名、应用标识、版本、安装包大小、SHA-256 与本地代码签名。
 
-赵教授的[文字库](data/README.md)可独立同步。其他内置人物的对白、出处与画像随各平台程序提供。
+赵教授的[文字库](data/README.md)可独立同步。Mac 版其他人物的对白、出处与画像通过人物包独立更新。Windows 版随程序更新。
 
 [赵教授 1.4.1 历史版本](https://github.com/jakobzhao/zaine/releases/tag/v1.4.1)保留独立下载和原有更新清单。
 
