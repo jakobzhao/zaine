@@ -1,3 +1,5 @@
+<img src="brand/zaine.svg" width="88" height="88" alt="在呢猫头鹰">
+
 # 在呢 · Zaine
 
 今天想和谁聊聊？从十位人物中选一位请到桌面上，工作间隙聊几句，也可以就这么安静地待着。
