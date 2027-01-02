@@ -4,28 +4,44 @@
 
 今天想和谁聊聊？从十二位人物中选一位请到桌面上，工作间隙聊几句，也可以就这么安静地待着。
 
-**[下载在呢 2.7.2 · Mac](https://github.com/jakobzhao/zaine/releases/download/v2.7.2/Zaine-2.7.2-Mac.zip)**　·　**[Windows x64 2.7.1](https://github.com/jakobzhao/zaine/releases/download/v2.7.1/Zaine-2.7.1-Windows-x64.exe)**　·　[发布说明和校验值](https://github.com/jakobzhao/zaine/releases/tag/v2.7.2)
+**[下载在呢 2.7.14 · Mac](https://github.com/jakobzhao/zaine/releases/download/v2.7.14/Zaine-2.7.14-Mac.zip)**　·　**[Windows x64 2.7.1](https://github.com/jakobzhao/zaine/releases/download/v2.7.1/Zaine-2.7.1-Windows-x64.exe)**　·　[发布说明和校验值](https://github.com/jakobzhao/zaine/releases/tag/v2.7.14)
 
 > **Mac 首次打开时看到「Apple 无法验证『在呢』是否含有恶意软件」？**
 >
-> Mac 2.7.2 使用本地签名，未经 Apple 公证。请先点 **完成（Done）**。仅在确认下载自[本项目发布页](https://github.com/jakobzhao/zaine/releases/tag/v2.7.2)、ZIP 的 SHA-256 与发布页一致且信任此应用时，才继续操作。
+> Mac 2.7.14 使用本地签名，未经 Apple 公证。请先点 **完成（Done）**。仅在确认下载自[本项目发布页](https://github.com/jakobzhao/zaine/releases/tag/v2.7.14)、ZIP 的 SHA-256 与发布页一致且信任此应用时，才继续操作。
 >
-> 打开 **系统设置 → 隐私与安全性**，向下找到「在呢」，点击 **仍要打开（Open Anyway）**，再按提示确认。此操作只对「在呢」生效。
+> 打开 **系统设置 → 隐私与安全性（System Settings → Privacy & Security）**，向下找到「在呢」，点击 **仍要打开（Open Anyway）**，再按提示确认。此操作只对「在呢」生效。
 >
 > 如果提示「将损坏你的电脑」「已损坏」或检测到恶意软件，请停止安装。[查看 Apple 安全说明](https://support.apple.com/zh-cn/102445)
 
-**Mac 2.7.2 修复小尺寸图标显示，Windows 保持 2.7.1。请手动安装。** 请先退出旧版。下载对应系统的程序即可，无需另外安装 Python 或 MCP 连接包。
+**Mac 2.7.14 新增主动陪伴和 AI 来源设置。Windows 保持 2.7.1。** 两个版本均可手动安装，无需另外安装连接包。
 
-## 一键连接 AI
+## Mac 主动陪伴与 AI 回应
 
-右键点桌面人物，选择「一键连接 AI」。
+右键桌面人物 → **设置 → AI 回应**。无需配置密钥也能使用「在呢」。想先试一句，可以选 **设置 → 手动提问**，不需要授予辅助功能权限。
 
-- **Claude Desktop**　先安装并登录 Claude Desktop。点选后，在呢会写入本机配置并开启接收。完全退出并重开 Claude Desktop 即可试聊。已有手动配置的同名工具会保留。
-- **ChatGPT**　选择「打开对话」，在 ChatGPT 中粘贴并发送人物提示词。普通对话可复制一句回应，再选「设置 → AI 思想陪伴 → 显示复制的短句」。自动回传需要工作区支持 Secure MCP Tunnel 和发言工具。
+- **Apple 本地 AI** 为默认来源。需要支持 Apple 智能的 Mac、macOS 26 或更高版本，以及可用的中文系统模型。可到「系统设置 → Apple 智能与 Siri」（System Settings → Apple Intelligence & Siri）检查。模型不可用时使用本地语录或思考题。
+- **OpenAI（ChatGPT API）** 支持粘贴 API Key，或点「导入」选择只含密钥的文本文件、含 `OPENAI_API_KEY` 的 .env 文件。API 单独计费，ChatGPT 订阅不含 API 额度。其他兼容服务请填写完整的 HTTPS Chat Completions 地址、模型和该服务的密钥。密钥按接口地址保存在 Mac 钥匙串（Keychain）中，可在原设置里移除。
+- **优选 AI 生成** 默认开启。关闭后仅使用本地语录和思考题。选择云端服务时，点「预览发送」查看文字、服务地址和模型，再点「发送一次」才会把该段文字和人物提示发给服务商。请勿提交敏感信息或他人的私密内容。
 
-[查看连接步骤、权限与移除方法](MCP.md) · [上一个版本 2.7.0](https://github.com/jakobzhao/zaine/releases/tag/v2.7.0)
+<details>
+<summary>查看 Mac 上的 OpenAI 设置窗口</summary>
 
-在呢不会监听键盘或读取输入框。AI 发言标注为演绎，屏幕旁的人也能看到。选择「陪我安静一会儿」可暂停。不使用 AI 的朋友只需下载对应系统的程序。
+![「AI 回应」设置中的来源、优选 AI 生成开关及密钥导入按钮](docs/ai-reply.png)
+
+</details>
+
+### 让桌面人物在你打字时回应
+
+1. 在状态条点「开启陪伴」，或右键人物开启主动陪伴。首次使用按提示到「系统设置 → 隐私与安全性 → 辅助功能」（System Settings → Privacy & Security → Accessibility）允许「在呢」。升级后若提示权限未生效，请确认授权对应当前安装的应用。
+2. 在已允许的应用里打字。若 Chrome 或微信显示「尚未开启」，点「允许此应用」。在 Chrome 地址栏输入「为什么海水有咸味」，先停两秒再按回车。自然模式下，在本机回应前通常等约 1.4 秒，连续回应之间也有间隔。
+3. 点「暂停」可停止读取。已确认的应用会被记住，下次启动自动恢复，手动暂停的状态也会保留。
+
+主动陪伴通过 macOS 辅助功能读取获准前台应用中当前聚焦的短文本框。超过约 600 个字的内容会跳过。浏览器授权涉及各标签页。应用会跳过能识别的密码框、网址和敏感内容，过滤无法覆盖所有情况。编辑隐私信息前请暂停，屏幕上的回应可能被旁人看到。微信等应用的部分输入框不会向系统提供文字，立即发送也可能来不及识别。此时可使用「手动提问」。
+
+## Windows 2.7.1
+
+Windows 保留「一键连接 AI」和原有功能。[查看 Claude Desktop 和 ChatGPT 的连接步骤及移除方法](MCP.md)。Mac 2.7.14 使用上面的「AI 回应」设置。
 
 ## 人物馆
 
@@ -58,7 +74,7 @@ Mac 版适用于 macOS 13 及以上，支持 Apple 芯片和 Intel。退出旧�
 
 ## 更新与旧版
 
-Mac 2.7.2 暂未通过自动更新推送，[2.6.0 及其签名清单](https://github.com/jakobzhao/zaine/releases/tag/v2.6.0)仍可用。
+Mac 2.7.14 暂未通过自动更新推送，[2.6.0 及其签名清单](https://github.com/jakobzhao/zaine/releases/tag/v2.6.0)仍可用。
 
 在呢 Mac 版默认每天检查[签名更新清单](https://github.com/jakobzhao/zaine/releases/latest/download/zaine-mac.json)，可在「设置 → 软件更新」里更改更新源或开启自动安装。安装前核验 Ed25519 清单签名、应用标识、版本、安装包大小、SHA-256 与本地代码签名。
 
