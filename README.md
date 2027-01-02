@@ -2,23 +2,26 @@
 
 今天想和谁聊聊？从十位人物中选一位请到桌面上，工作间隙聊几句，也可以就这么安静地待着。
 
-**[下载在呢 2.7.0 · Mac](https://github.com/jakobzhao/zaine/releases/download/v2.7.0/Zaine-2.7.0-Mac.zip)**　·　**[Windows x64 2.7.0](https://github.com/jakobzhao/zaine/releases/download/v2.7.0/Zaine-2.7.0-Windows-x64.exe)**　·　[发布说明和校验值](https://github.com/jakobzhao/zaine/releases/tag/v2.7.0)
+**[下载在呢 2.7.1 · Mac](https://github.com/jakobzhao/zaine/releases/download/v2.7.1/Zaine-2.7.1-Mac.zip)**　·　**[Windows x64 2.7.1](https://github.com/jakobzhao/zaine/releases/download/v2.7.1/Zaine-2.7.1-Windows-x64.exe)**　·　[发布说明和校验值](https://github.com/jakobzhao/zaine/releases/tag/v2.7.1)
 
 > **Mac 首次打开时看到「Apple 无法验证『在呢』是否含有恶意软件」？**
 >
-> 2.7.0 使用本地签名，未经 Apple 公证。请先点 **完成（Done）**。仅在确认下载自[本项目发布页](https://github.com/jakobzhao/zaine/releases/tag/v2.7.0)、ZIP 的 SHA-256 与发布页一致且信任此应用时，才继续操作。
+> 2.7.1 使用本地签名，未经 Apple 公证。请先点 **完成（Done）**。仅在确认下载自[本项目发布页](https://github.com/jakobzhao/zaine/releases/tag/v2.7.1)、ZIP 的 SHA-256 与发布页一致且信任此应用时，才继续操作。
 >
 > 打开 **系统设置 → 隐私与安全性**，向下找到「在呢」，点击 **仍要打开（Open Anyway）**，再按提示确认。此操作只对「在呢」生效。
 >
 > 如果提示「将损坏你的电脑」「已损坏」或检测到恶意软件，请停止安装。[查看 Apple 安全说明](https://support.apple.com/zh-cn/102445)
 
-**2.7.0 需手动下载安装。** 已使用 2.6.0 的朋友请先退出旧版。常用的「换个神态」已移到右键一级菜单。移除了「听听别人怎么说」和「人物串门」，保留「我的收藏」与「鼓励我一下」。
+**2.7.1 需手动安装。** 请先退出旧版。下载对应系统的程序即可，无需另外安装 Python 或 MCP 连接包。
 
-## AI 思想陪伴（可选）
+## 一键连接 AI
 
-[下载 MCP 连接包](https://github.com/jakobzhao/zaine/releases/download/v2.7.0/Zaine-2.7.0-MCP.zip) · [查看连接步骤](MCP.md)
+右键点桌面人物，选择「一键连接 AI」。
 
-让当前桌面人物从自己的视角回应你在 AI 对话里提出的问题。默认关闭。先配置支持 MCP 的 AI 客户端，再右键打开「设置 → AI 思想陪伴」，允许接收发言，复制陪伴指令到对话中。Claude Desktop 可用本地 stdio，ChatGPT 需要工作区支持 Secure MCP Tunnel 和发言工具。是否调用、是否需要确认由客户端决定。
+- **Claude Desktop**　先安装并登录 Claude Desktop。点选后，在呢会写入本机配置并开启接收。完全退出并重开 Claude Desktop 即可试聊。已有手动配置的同名工具会保留。
+- **ChatGPT**　选择「打开对话」，在 ChatGPT 中粘贴并发送人物提示词。普通对话可复制一句回应，再选「设置 → AI 思想陪伴 → 显示复制的短句」。自动回传需要工作区支持 Secure MCP Tunnel 和发言工具。
+
+[查看连接步骤、权限与移除方法](MCP.md) · [上一个版本 2.7.0](https://github.com/jakobzhao/zaine/releases/tag/v2.7.0)
 
 在呢不会监听键盘或读取输入框。AI 发言标注为演绎，屏幕旁的人也能看到。选择「陪我安静一会儿」可暂停。不使用 AI 的朋友只需下载对应系统的程序。
 
@@ -48,7 +51,7 @@ Mac 版适用于 macOS 13 及以上，支持 Apple 芯片和 Intel。退出旧�
 
 ## 更新与旧版
 
-2.7.0 暂未通过自动更新推送，[2.6.0 及其签名清单](https://github.com/jakobzhao/zaine/releases/tag/v2.6.0)仍可用。
+2.7.1 暂未通过自动更新推送，[2.6.0 及其签名清单](https://github.com/jakobzhao/zaine/releases/tag/v2.6.0)仍可用。
 
 在呢 Mac 版默认每天检查[签名更新清单](https://github.com/jakobzhao/zaine/releases/latest/download/zaine-mac.json)，可在「设置 → 软件更新」里更改更新源或开启自动安装。安装前核验 Ed25519 清单签名、应用标识、版本、安装包大小、SHA-256 与本地代码签名。
 
