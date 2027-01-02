@@ -1,0 +1,22 @@
+name: Attach verified Zaine 2.7.14 binaries to draft
+on:
+  push:
+    branches: [distribution/v2.7.14]
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - working-directory: dist
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          sha256sum -c SHA256SUMS
+          test "$(gh api repos/jakobzhao/zaine/releases/507328313 --jq '[.draft,.tag_name] | @csv')" = 'true,"v2.7.14"'
+          gh release upload v2.7.14 Zaine-2.7.14-Mac.zip --repo jakobzhao/zaine
