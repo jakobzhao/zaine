@@ -16,6 +16,10 @@
 
 Mac 版常驻赵教授，首次启动时从 GitHub 自动下载另外九位的[人物包](https://github.com/jakobzhao/zaine/tree/main/characters)，成功后可离线使用。若只看到赵教授，请联网后右键选择「切换人物 → 同步人物包」。手动导入的同名人物包优先。
 
+## 人物馆预览版
+
+[试用人物馆 · Mac、Windows 与人物目录生成工具](https://github.com/jakobzhao/zaine/releases/tag/v2.5.0-gallery.1)。赵教授常驻，其他人物按需下载。预览版单独安装，现有正式版不会自动升级到预览版。
+
 ## 第一次见面
 
 Mac 版适用于 macOS 13 及以上，支持 Apple 芯片和 Intel。退出旧版，解压 ZIP，将「在呢.app」拖进「应用程序」后打开。从「赵教授」或「在呢」本机预览版首次迁移需要手动安装。
