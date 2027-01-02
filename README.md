@@ -2,31 +2,27 @@
 
 今天想和谁聊聊？从十位人物中选一位请到桌面上，工作间隙聊几句，也可以就这么安静地待着。
 
-**[下载在呢 2.5.0 · Mac](https://github.com/jakobzhao/zaine/releases/download/v2.5.0/Zaine-2.5.0-Mac.zip)**　·　**[Windows x64 体验版 2.5.0](https://github.com/jakobzhao/zaine/releases/download/v2.5.0/Zaine-2.5.0-Windows-x64.exe)**　·　[发布说明和校验值](https://github.com/jakobzhao/zaine/releases/tag/v2.5.0)
+**[下载在呢 2.6.0 · Mac](https://github.com/jakobzhao/zaine/releases/download/v2.6.0/Zaine-2.6.0-Mac.zip)**　·　**[Windows x64 2.6.0](https://github.com/jakobzhao/zaine/releases/download/v2.6.0/Zaine-2.6.0-Windows-x64.exe)**　·　[发布说明和校验值](https://github.com/jakobzhao/zaine/releases/tag/v2.6.0)
 
 > **Mac 首次打开时看到「Apple 无法验证『在呢』是否含有恶意软件」？**
 >
-> 2.5.0 使用本地签名，未经 Apple 公证。请先点 **完成（Done）**。仅在确认下载自[本项目发布页](https://github.com/jakobzhao/zaine/releases/tag/v2.5.0)、ZIP 的 SHA-256 与发布页一致且信任此应用时，才继续操作。
+> 2.6.0 使用本地签名，未经 Apple 公证。请先点 **完成（Done）**。仅在确认下载自[本项目发布页](https://github.com/jakobzhao/zaine/releases/tag/v2.6.0)、ZIP 的 SHA-256 与发布页一致且信任此应用时，才继续操作。
 >
 > 打开 **系统设置 → 隐私与安全性**，向下找到「在呢」，点击 **仍要打开（Open Anyway）**，再按提示确认。此操作只对「在呢」生效。
 >
 > 如果提示「将损坏你的电脑」「已损坏」或检测到恶意软件，请停止安装。[查看 Apple 安全说明](https://support.apple.com/zh-cn/102445)
 
-**2.5.0 新增 54 张人物插画**。庄子指尖停蝶，苏东坡提笔，哈维展开城市地图。右键选择「设置 → 换个神态」即可查看。
+## 人物馆
 
-Mac 版常驻赵教授，首次启动时从 GitHub 自动下载另外九位的[人物包](https://github.com/jakobzhao/zaine/tree/main/characters)，成功后可离线使用。若只看到赵教授，请联网后右键选择「切换人物 → 同步人物包」。手动导入的同名人物包优先。
-
-## 人物馆预览版
-
-[试用人物馆 · Mac、Windows 与人物目录生成工具](https://github.com/jakobzhao/zaine/releases/tag/v2.5.0-gallery.1)。赵教授常驻，其他人物按需下载。预览版单独安装，现有正式版不会自动升级到预览版。
+赵教授常驻。右键打开「人物馆」，选择「请到桌面」，下载后点「换你陪我」。已请来的伙伴可以离线使用。「刷新目录」查看新朋友和更新，点「更新内容」只补齐需要的素材。新写的陪伴语单独标注 AI 嘴替。
 
 ## 第一次见面
 
 Mac 版适用于 macOS 13 及以上，支持 Apple 芯片和 Intel。退出旧版，解压 ZIP，将「在呢.app」拖进「应用程序」后打开。从「赵教授」或「在呢」本机预览版首次迁移需要手动安装。
 
-Mac 版点头像选择陪伴你的人。右键「切换人物」随时换人，重启后记住上次选择。可以导入本地人物包、人物文件夹或公开 HTTPS 链接。导入前请核对来源。
+通过人物馆可以导入本地人物包或公开 HTTPS 链接。导入前请核对来源。
 
-**Windows x64 体验版**　退出旧版，下载并双击 EXE，无需安装。右键选择「切换人物」，下次启动会记住选择。内置十位人物，支持气泡互动、查找引文与出处、同题对照和本机收藏（最多 20 条）。暂不支持导入外部人物包。程序需手动更新，未做 Authenticode 签名，尚未在 Windows 真机验证。
+**Windows x64**　需 .NET Framework 4.8。退出旧版，下载并双击 EXE。程序需手动更新，未做 Authenticode 签名。
 
 ## 十位桌面伙伴
 
@@ -44,7 +40,7 @@ Mac 版点头像选择陪伴你的人。右键「切换人物」随时换人，�
 
 在呢 Mac 版默认每天检查[签名更新清单](https://github.com/jakobzhao/zaine/releases/latest/download/zaine-mac.json)，可在「设置 → 软件更新」里更改更新源或开启自动安装。安装前核验 Ed25519 清单签名、应用标识、版本、安装包大小、SHA-256 与本地代码签名。
 
-赵教授的[文字库](data/README.md)可独立同步。Mac 版其他人物的对白、出处与画像通过人物包独立更新。Windows 版随程序更新。
+赵教授的[文字库](data/README.md)可独立同步。Mac 与 Windows 版均支持按需下载及更新人物包。
 
 [赵教授 1.4.1 历史版本](https://github.com/jakobzhao/zaine/releases/tag/v1.4.1)保留独立下载和原有更新清单。
 
