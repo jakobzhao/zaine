@@ -4,17 +4,17 @@
 
 今天想和谁聊聊？从十二位人物中选一位请到桌面上，工作间隙聊几句，也可以就这么安静地待着。
 
-**[下载在呢 2.7.27 · Mac](https://github.com/jakobzhao/zaine/releases/download/v2.7.27/Zaine-2.7.27-Mac.pkg)**　·　**[Windows x64 2.7.1](https://github.com/jakobzhao/zaine/releases/download/v2.7.1/Zaine-2.7.1-Windows-x64.exe)**　·　[发布说明和校验值](https://github.com/jakobzhao/zaine/releases/tag/v2.7.27)
+**[下载在呢 2.7.28 · Mac](https://github.com/jakobzhao/zaine/releases/download/v2.7.28/Zaine-2.7.28-Mac.pkg)**　·　**[Windows x64 2.7.1](https://github.com/jakobzhao/zaine/releases/download/v2.7.1/Zaine-2.7.1-Windows-x64.exe)**　·　[发布说明和校验值](https://github.com/jakobzhao/zaine/releases/tag/v2.7.28)
 
 > **Mac 首次打开时看到「Apple 无法验证『在呢』是否含有恶意软件」？**
 >
-> Mac 2.7.27 使用本地签名，未经 Apple 公证。请先点 **完成（Done）**。仅在确认下载自[本项目发布页](https://github.com/jakobzhao/zaine/releases/tag/v2.7.27)、下载文件的 SHA-256 与发布页一致且信任此应用时，才继续操作。
+> Mac 2.7.28 使用本地签名，未经 Apple 公证。请先点 **完成（Done）**。仅在确认下载自[本项目发布页](https://github.com/jakobzhao/zaine/releases/tag/v2.7.28)、下载文件的 SHA-256 与发布页一致且信任此应用时，才继续操作。
 >
 > 打开 **系统设置 → 隐私与安全性（System Settings → Privacy & Security）**，向下找到「在呢」，点击 **仍要打开（Open Anyway）**，再按提示确认。此操作只对「在呢」生效。
 >
 > 如果提示「将损坏你的电脑」「已损坏」或检测到恶意软件，请停止安装。[查看 Apple 安全说明](https://support.apple.com/zh-cn/102445)
 
-**Mac 2.7.27** 右键人物，点击菜单首项「AI 具身」即可开启或暂停自动回应。Windows 保持 2.7.1。
+**Mac 2.7.28** 修复了「关于在呢」显示旧版本号的问题。右键人物，选择「设置 → 关于在呢 · Zaine」可核对版本号和构建号（59）。Windows 保持 2.7.1。
 
 ## Mac AI 具身与 AI 回应
 
@@ -52,7 +52,7 @@ AI 具身通过 macOS 辅助功能读取获准前台应用中当前聚焦的短�
 
 ## Windows 2.7.1
 
-Windows 保留「一键连接 AI」和原有功能。[查看 Claude Desktop 和 ChatGPT 的连接步骤及移除方法](MCP.md)。Mac 2.7.27 使用上面的「AI 回应」设置。
+Windows 保留「一键连接 AI」和原有功能。[查看 Claude Desktop 和 ChatGPT 的连接步骤及移除方法](MCP.md)。Mac 2.7.28 使用上面的「AI 回应」设置。
 
 ## 人物馆
 
@@ -60,7 +60,7 @@ Windows 保留「一键连接 AI」和原有功能。[查看 Claude Desktop 和 
 
 ## 第一次见面
 
-Mac 版适用于 macOS 13 及以上，支持 Apple 芯片和 Intel。退出旧版，双击 PKG 安装到「应用程序」。也可下载 [Mac ZIP](https://github.com/jakobzhao/zaine/releases/download/v2.7.27/Zaine-2.7.27-Mac.zip)，解压后将「在呢.app」拖进「应用程序」。从「赵教授」或「在呢」本机预览版首次迁移需要手动安装。
+Mac 版适用于 macOS 13 及以上，支持 Apple 芯片和 Intel。退出旧版，双击 PKG 安装到「应用程序」。也可下载 [Mac ZIP](https://github.com/jakobzhao/zaine/releases/download/v2.7.28/Zaine-2.7.28-Mac.zip)，解压后将「在呢.app」拖进「应用程序」。从「赵教授」或「在呢」本机预览版首次迁移需要手动安装。
 
 通过人物馆可以导入本地人物包或公开 HTTPS 链接。导入前请核对来源。
 
@@ -85,7 +85,7 @@ Mac 版右键菜单保留「鼓励我一下」「你怎么看？」和「我的�
 
 ## 更新与旧版
 
-Mac 2.7.27 暂未通过自动更新推送，[2.6.0 及其签名清单](https://github.com/jakobzhao/zaine/releases/tag/v2.6.0)仍可用。
+Mac 2.7.28 需手动下载安装。GitHub Latest 中的 JSON 文件保留了旧版更新通道，[2.6.0 及其签名清单](https://github.com/jakobzhao/zaine/releases/tag/v2.6.0)仍可用。
 
 在呢 Mac 版默认每天检查[签名更新清单](https://github.com/jakobzhao/zaine/releases/latest/download/zaine-mac.json)，可在「设置 → 软件更新」里更改更新源或开启自动安装。安装前核验 Ed25519 清单签名、应用标识、版本、安装包大小、SHA-256 与本地代码签名。
 
