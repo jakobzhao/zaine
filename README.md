@@ -2,7 +2,7 @@
 
 # 在呢 · Zaine
 
-今天想和谁聊聊？从十位人物中选一位请到桌面上，工作间隙聊几句，也可以就这么安静地待着。
+今天想和谁聊聊？从十二位人物中选一位请到桌面上，工作间隙聊几句，也可以就这么安静地待着。
 
 **[下载在呢 2.7.1 · Mac](https://github.com/jakobzhao/zaine/releases/download/v2.7.1/Zaine-2.7.1-Mac.zip)**　·　**[Windows x64 2.7.1](https://github.com/jakobzhao/zaine/releases/download/v2.7.1/Zaine-2.7.1-Windows-x64.exe)**　·　[发布说明和校验值](https://github.com/jakobzhao/zaine/releases/tag/v2.7.1)
 
@@ -39,7 +39,12 @@ Mac 版适用于 macOS 13 及以上，支持 Apple 芯片和 Intel。退出旧�
 
 **Windows x64**　需 .NET Framework 4.8。退出旧版，下载并双击 EXE。程序需手动更新，未做 Authenticode 签名。
 
-## 十位桌面伙伴
+## 十二位桌面伙伴
+
+- **叔本华**　聊独处、幸福、读书和写作。引文据 T. Bailey Saunders 英译本转译。
+- **罗素**　聊怀疑、工作、自由和爱。引文选自《哲学问题》《政治理想》等著作。
+
+两位新朋友各有 9 张插画、16 条附出处的译文。右键打开「人物馆」→「刷新目录」→「请到桌面」。已有人物馆的用户无需重新安装。
 
 - **赵教授**　日常、工作、旅行、学术、人生和情感。Mac 版可在漫画与真人形象间切换，查看论文摘要和原文链接。[华盛顿大学 Humanistic GIS Lab 论文集](https://hgis.csde.washington.edu/publications/)
 - **段义孚**　20 句原文中译和生活提醒。点击「出处」查看英文、书目和来源，间接引文注明转引。提醒注明「AI 嘴替 · 非段义孚原话」。人物插画为 AI 辅助创作。
